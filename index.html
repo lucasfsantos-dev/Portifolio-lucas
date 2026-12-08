@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Francisco | Portfólio Desenvolvedor</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Biblioteca de Ícones Vetoriais: Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <!-- Folha de Estilos Externa -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- CABEÇALHO E NAVEGAÇÃO -->
+  <header class="header">
+    <div class="container header-content">
+      <a href="#inicio" class="logo">&lt;LucasFrancisco /&gt;</a>
+      
+      <nav aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#habilidades">Skills</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+          <li>
+            <a href="#contato" class="status-badge">
+              <span class="ponto-verde"></span> Disponível para Projetos
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SEÇÃO 1: APRESENTAÇÃO (HERO) -->
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <span class="tag-curso">
+          <i class="ph ph-graduation-cap"></i> Estudante de Análise e Desenvolvimento de Sistemas
+        </span>
+        <h1>Olá, eu sou <span class="destaque">Lucas Francisco</span></h1>
+        <p class="subtitulo">
+          Desenvolvedor Front-End em formação apaixonado por criar soluções digitais eficientes, acessíveis e modernas.
+        </p>
+        <div class="hero-acoes">
+          <a href="#projetos" class="btn-primario">
+            Ver Projetos <i class="ph ph-arrow-right"></i>
+          </a>
+          <a href="#contato" class="btn-secundario">
+            Falar Comigo
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-imagem">
+        <div class="foto-moldura">
+          <img src="img/perfil.png" alt="Foto de perfil de Lucas Francisco Santos de Araujo">
+          <div class="icone-flutuante" aria-hidden="true">
+            <i class="ph ph-cpu"></i>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 2 & 3: SOBRE MIM E HABILIDADES (BENTO GRID) -->
+    <div class="bento-grid">
+      
+      <!-- SOBRE MIM -->
+      <section id="sobre" class="bento-card">
+        <div class="card-header">
+          <i class="ph ph-user-circle"></i>
+          <h2>Sobre Mim</h2>
+        </div>
+        <p>
+          Sou <strong>Lucas Francisco Santos de Araujo</strong>, tenho 19 anos e curso <strong>Tecnologia em Análise e Desenvolvimento de Sistemas (ADS)</strong> no Instituto Federal.
+        </p>
+        <p>
+          Tenho foco em engenharia de software e desenvolvimento web front-end, transformando lógica de programação em interfaces modernas e funcionais. Busco minha primeira oportunidade de estágio para aplicar meus conhecimentos em HTML5, CSS3, Git e Java com aprendizado contínuo.
+        </p>
+      </section>
+
+      <!-- HABILIDADES (SKILLS) -->
+      <section id="habilidades" class="bento-card">
+        <div class="card-header">
+          <i class="ph ph-code"></i>
+          <h2>Habilidades</h2>
+        </div>
+        <ul class="skills-lista">
+          <li class="skill-pill">
+            <i class="ph-fill ph-file-html cor-html"></i>
+            <span>HTML5</span>
+          </li>
+          <li class="skill-pill">
+            <i class="ph-fill ph-file-css cor-css"></i>
+            <span>CSS3</span>
+          </li>
+          <li class="skill-pill">
+            <i class="ph-fill ph-file-js cor-js"></i>
+            <span>JavaScript</span>
+          </li>
+          <li class="skill-pill">
+            <i class="ph-fill ph-git-branch cor-git"></i>
+            <span>Git &amp; GitHub</span>
+          </li>
+          <li class="skill-pill">
+            <i class="ph ph-grid-four cor-grid"></i>
+            <span>CSS Grid / Flexbox</span>
+          </li>
+          <li class="skill-pill">
+            <i class="ph ph-paint-brush cor-ui"></i>
+            <span>UI/UX Design</span>
+          </li>
+          <li class="skill-pill">
+            <i class="ph ph-coffee cor-java"></i>
+            <span>Java</span>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+
+    <!-- SEÇÃO 4: PORTFÓLIO (PROJETOS) -->
+    <section id="projetos" class="projetos-section">
+      <div class="section-header">
+        <h2>Projetos em Destaque</h2>
+        <p>Trabalhos desenvolvidos na disciplina e interfaces conceituais</p>
+      </div>
+
+      <div class="projetos-grid">
+
+        <!-- PROJETO 1: NEXTTECH -->
+        <article class="projeto-card">
+          <div class="projeto-thumb">
+            <img src="img/nexttech.jpg" alt="Captura de tela da página inicial do e-commerce NextTech Hardware e Periféricos">
+          </div>
+          <div class="projeto-conteudo">
+            <h3>NextTech - Hardware &amp; Periféricos</h3>
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Flexbox</span>
+              <span>UI Design</span>
+            </div>
+            <p>E-commerce de hardware, notebooks, monitores e periféricos com catálogo organizado e interface moderna.</p>
+            <div class="projeto-links">
+              <a href="https://github.com/lucasfsantos-dev" target="_blank" rel="noopener noreferrer">
+                <i class="ph ph-github-logo"></i> Ver no GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJETO 2: CELL STORE -->
+        <article class="projeto-card">
+          <div class="projeto-thumb">
+            <img src="img/cellstore.jpg" alt="Captura de tela da loja virtual Cell Store Smart Tech destacando o iPhone 15 Pro">
+          </div>
+          <div class="projeto-conteudo">
+            <h3>Cell Store - Smart Tech</h3>
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Grid</span>
+              <span>Responsivo</span>
+            </div>
+            <p>Landing page e catálogo de loja de smartphones com destaque promocional, barra de busca e visual de alto contraste.</p>
+            <div class="projeto-links">
+              <a href="https://github.com/lucasfsantos-dev" target="_blank" rel="noopener noreferrer">
+                <i class="ph ph-github-logo"></i> Ver no GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJETO 3: CURRÍCULO & PORTFÓLIO INICIAL -->
+        <article class="projeto-card">
+          <div class="projeto-thumb">
+            <img src="img/curriculo.png" alt="Captura de tela da página de currículo acadêmico e profissional de Lucas Francisco">
+          </div>
+          <div class="projeto-conteudo">
+            <h3>Currículo &amp; Portfólio Inicial</h3>
+            <div class="tech-tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Flexbox</span>
+              <span>Semântica</span>
+            </div>
+            <p>Página de perfil acadêmico e profissional com informações de contato, formação em ADS e cursos concluídos.</p>
+            <div class="projeto-links">
+              <a href="https://github.com/lucasfsantos-dev" target="_blank" rel="noopener noreferrer">
+                <i class="ph ph-github-logo"></i> Ver no GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: CONTATO -->
+    <section id="contato" class="contato-section">
+      <div class="contato-card">
+        <h2>Vamos conversar?</h2>
+        <p>Entre em contato pelas redes abaixo para oportunidades de estágio, projetos ou networking.</p>
+        
+        <div class="contato-links">
+          <a href="https://github.com/lucasfsantos-dev" target="_blank" rel="noopener noreferrer" class="contato-btn">
+            <i class="ph ph-github-logo"></i> /lucasfsantos-dev
+          </a>
+          <a href="https://instagram.com/lucaaswq" target="_blank" rel="noopener noreferrer" class="contato-btn">
+            <i class="ph ph-instagram-logo"></i> @lucaaswq
+          </a>
+          <a href="mailto:lucasfranciscosantosdearaujo@gmail.com" class="contato-btn">
+            <i class="ph ph-envelope-simple"></i> lucasfranciscosantosdearaujo@gmail.com
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- RODAPÉ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Lucas Francisco Santos de Araujo. Desenvolvido com HTML5 e CSS3.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
